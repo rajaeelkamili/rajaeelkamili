@@ -2,10 +2,11 @@
 
 # Hi, I'm Rajae 👋
 
-**AI/ML Engineer in the making | Agentic AI & Applied ML**  
-*Final-year Engineering student building intelligent systems — from RAG and agentic AI to full-stack products that put them to use.*
+**AI/ML Engineering student | Agentic AI & Applied ML**  
+*Final-year engineering student building intelligent systems, from RAG and agentic AI to full-stack products that put them to use. Open to a 4 to 6 month PFE starting February 2027.*
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Rajae_Elkamili-0A66C2?style=flat&logo=linkedin&logoColor=white)](https://linkedin.com/in/rajae-elkamili)
+[![Portfolio](https://img.shields.io/badge/Portfolio-rajaeelkamili.github.io-1F4E79?style=flat&logo=githubpages&logoColor=white)](https://rajaeelkamili.github.io/portfolio/)
 [![Gmail](https://img.shields.io/badge/Email-contact-EA4335?style=flat&logo=gmail&logoColor=white)](mailto:elkamilirajae@gmail.com)
 
 </div>
@@ -14,9 +15,11 @@
 
 ## 👩‍💻 About Me
 
-Final-year Engineering student (ISIC) specializing in **AI/ML engineering** — applied Machine Learning, Deep Learning, and Generative/Agentic AI systems.
+Final-year engineering student in Information and Communication Systems (Systèmes d'Information et de Communication) at ENSA El Jadida, specializing in **AI/ML engineering** — applied Machine Learning, Deep Learning, and Generative/Agentic AI systems.
 
 During my internship at OCP Group, I built a multi-function agentic co-pilot for industrial plant operators, combining RAG-based retrieval, HSE checklist generation, and incident reporting. I like taking real operational problems and turning them into working, end-to-end AI systems — not just notebooks.
+
+I also build small, honestly evaluated ML prototypes, such as an unsupervised anomaly detection study on industrial sensor data (SKAB) where I report false alarms, not just a single score.
 
 My background also spans full-stack and mobile development, which I bring into how I design and ship the systems I build.
 
@@ -25,6 +28,8 @@ My background also spans full-stack and mobile development, which I bring into h
 ## 🌱 Currently Exploring
 
 - Agentic AI & multi-agent orchestration
+- Time-series anomaly detection and predictive maintenance
+- MLOps (tracking, serving, evaluation)
 - RAG systems (custom pipelines & LangChain)
 - Deep Learning (PyTorch)
 - LLMs & fine-tuning
@@ -94,6 +99,8 @@ My background also spans full-stack and mobile development, which I bring into h
 |---------|-------------|-------|
 | 🏭 Co-pilote Agentique JFC4 (Private — OCP internship) | Agentic co-pilot for plant operators: RAG retrieval, HSE checklist generation, incident reporting, multi-agent audit simulator, ML deviation detection | Qwen2.5 · ChromaDB · BM25 · FastAPI · React |
 | [🎯 PFE Search Assistant](https://github.com/rajaeelkamili/pfe-search-assistant) | Agentic tool combining job/profile matching, RAG over my own portfolio, and cover letter generation — built to solve my own PFE search | LangChain · Ollama · FastAPI · scikit-learn |
+| [📈 Sensor Anomaly Detection (SKAB)](https://github.com/rajaeelkamili/sensor-anomaly-skab) | Unsupervised anomaly detection on industrial sensor time series: autoencoder, Isolation Forest and ECOD compared with per-run protocols, AUROC and false-alarm analysis, Streamlit dashboard, FastAPI, tests | PyTorch · PyOD · ruptures · Streamlit · FastAPI |
+| 📶 IIoT over 4G/5G (Private — group project) | SimPy network simulator validated against M/G/1 theory (0.20% gap), scheduler comparison (FIFO, priority, slicing, WFQ), AI latency prediction (3.9 ms MAE vs 18.4 ms baseline) | SimPy · scikit-learn · Streamlit |
 | [🚀 MLOps: Digits Classifier Deployment](https://github.com/rajaeelkamili/mlops-digits-deployment) | End-to-end deployment: MLflow experiment tracking, FastAPI serving, Docker containerization | PyTorch · MLflow · FastAPI · Docker |
 | [🤖 RAG & Agentic AI with LangChain](https://github.com/rajaeelkamili/rag-agentic-langchain) | Hybrid RAG retrieval + tool-calling agent, benchmarked against a custom-built pipeline | LangChain · Ollama · FAISS |
 | [🫁 Pneumonia Detection](https://github.com/SHIR-Team/DeepLearning_Project_2025) | CNN-based chest X-ray classifier with FastAPI backend + Streamlit UI | TensorFlow · FastAPI · Streamlit |
@@ -134,7 +141,7 @@ My background also spans full-stack and mobile development, which I bring into h
 
 <div align="center">
 
-*Final year ISIC Engineering Student @ ENSAJ El Jadida*  
+*Final-year Engineering Student @ ENSA El Jadida*  
 *Trilingual — Arabic · French · English*
 
 </div>
