@@ -15,9 +15,9 @@
 
 ## 👩‍💻 About Me
 
-Final-year engineering student in Information and Communication Systems (Systèmes d'Information et de Communication) at ENSA El Jadida, specializing in **AI/ML engineering** — applied Machine Learning, Deep Learning, and Generative/Agentic AI systems.
+Final-year engineering student in Information and Communication Systems (Systèmes d'Information et de Communication) at ENSA El Jadida, specializing in **AI/ML engineering** - applied Machine Learning, Deep Learning, and Generative/Agentic AI systems.
 
-During my internship at OCP Group, I built a multi-function agentic co-pilot for industrial plant operators, combining RAG-based retrieval, HSE checklist generation, and incident reporting. I like taking real operational problems and turning them into working, end-to-end AI systems — not just notebooks.
+During my internship at OCP Group, I built a multi-function agentic co-pilot for industrial plant operators, combining RAG-based retrieval, HSE checklist generation, and incident reporting. I like taking real operational problems and turning them into working, end-to-end AI systems - not just notebooks.
 
 I also build small, honestly evaluated ML prototypes, such as an unsupervised anomaly detection study on industrial sensor data (SKAB) where I report false alarms, not just a single score.
 
@@ -25,14 +25,25 @@ My background also spans full-stack and mobile development, which I bring into h
 
 ---
 
-## 🌱 Currently Exploring
+## ⭐ Start here
 
-- Agentic AI & multi-agent orchestration
-- Time-series anomaly detection and predictive maintenance
-- MLOps (tracking, serving, evaluation)
-- RAG systems (custom pipelines & LangChain)
-- Deep Learning (PyTorch)
-- LLMs & fine-tuning
+If you only have two minutes, these three show how I work:
+
+1. **[Sensor Anomaly Detection (SKAB)](https://github.com/rajaeelkamili/sensor-anomaly-skab)**: three detectors compared under a strict unsupervised protocol, with false alarms reported and a failed transfer test documented.
+2. **[RAG & Agentic AI with LangChain](https://github.com/rajaeelkamili/rag-agentic-langchain)**: hybrid retrieval plus a tool-calling agent on a small local model.
+3. **[MLOps: Digits Classifier Deployment](https://github.com/rajaeelkamili/mlops-digits-deployment)**: MLflow tracking, FastAPI serving, Docker.
+
+Full case studies, a CV and two small interactive demos are on my **[portfolio](https://rajaeelkamili.github.io/portfolio/)**.
+
+---
+
+## 🔨 Currently building
+
+- **[NEXUS](https://github.com/rajaeelkamili/intelligent-industrial-digital-twin)**: industrial digital twin skeleton (anomaly detection, remaining useful life).
+- **[AgentForge](https://github.com/rajaeelkamili/AgentForge)**: multi-agent pipeline from written requirement to code, tests and deployment files.
+- **[Agent Reliability and Cost Platform](https://github.com/rajaeelkamili/agent-reliability-platform)**: tracing and evaluating LLM agents on quality, latency and cost.
+
+All three are work in progress.
 
 ---
 
@@ -97,51 +108,52 @@ My background also spans full-stack and mobile development, which I bring into h
 
 | Project | Description | Stack |
 |---------|-------------|-------|
-| 🏭 Co-pilote Agentique JFC4 (Private — OCP internship) | Agentic co-pilot for plant operators: RAG retrieval, HSE checklist generation, incident reporting, multi-agent audit simulator, ML deviation detection | Qwen2.5 · ChromaDB · BM25 · FastAPI · React |
-| [🎯 PFE Search Assistant](https://github.com/rajaeelkamili/pfe-search-assistant) | Agentic tool combining job/profile matching, RAG over my own portfolio, and cover letter generation — built to solve my own PFE search | LangChain · Ollama · FastAPI · scikit-learn |
+| 🏭 Co-pilote Agentique JFC4 (Private - OCP internship) | Agentic co-pilot for plant operators: RAG retrieval, HSE checklist generation, incident reporting, multi-agent audit simulator, ML deviation detection | Qwen2.5 · ChromaDB · BM25 · FastAPI · React |
+| [🎯 PFE Search Assistant](https://github.com/rajaeelkamili/pfe-search-assistant) | Agentic tool combining job/profile matching, RAG over my own portfolio, and cover letter generation - built to solve my own PFE search | LangChain · Ollama · FastAPI · scikit-learn |
 | [📈 Sensor Anomaly Detection (SKAB)](https://github.com/rajaeelkamili/sensor-anomaly-skab) | Unsupervised anomaly detection on industrial sensor time series: autoencoder, Isolation Forest and ECOD compared with per-run protocols, AUROC and false-alarm analysis, Streamlit dashboard, FastAPI, tests | PyTorch · PyOD · ruptures · Streamlit · FastAPI |
-| 📶 IIoT over 4G/5G (Private — group project) | SimPy network simulator validated against M/G/1 theory (0.20% gap), scheduler comparison (FIFO, priority, slicing, WFQ), AI latency prediction (3.9 ms MAE vs 18.4 ms baseline) | SimPy · scikit-learn · Streamlit |
+| 📶 IIoT over 4G/5G (Private - group project) | SimPy network simulator validated against M/G/1 theory (0.20% gap), scheduler comparison (FIFO, priority, slicing, WFQ), AI latency prediction (3.9 ms MAE vs 18.4 ms baseline) | SimPy · scikit-learn · Streamlit |
 | [🚀 MLOps: Digits Classifier Deployment](https://github.com/rajaeelkamili/mlops-digits-deployment) | End-to-end deployment: MLflow experiment tracking, FastAPI serving, Docker containerization | PyTorch · MLflow · FastAPI · Docker |
 | [🤖 RAG & Agentic AI with LangChain](https://github.com/rajaeelkamili/rag-agentic-langchain) | Hybrid RAG retrieval + tool-calling agent, benchmarked against a custom-built pipeline | LangChain · Ollama · FAISS |
 | [🫁 Pneumonia Detection](https://github.com/SHIR-Team/DeepLearning_Project_2025) | CNN-based chest X-ray classifier with FastAPI backend + Streamlit UI | TensorFlow · FastAPI · Streamlit |
-| [💬 Sentiment LSTM Classifier](https://github.com/rajaeelkamili/sentiment-lstm-classifier) | Bidirectional LSTM for sentiment analysis — documented iteration from underfitting to overfitting to a validated result via early stopping | PyTorch |
+| [💬 Sentiment LSTM Classifier](https://github.com/rajaeelkamili/sentiment-lstm-classifier) | Bidirectional LSTM for sentiment analysis - documented iteration from underfitting to overfitting to a validated result via early stopping | PyTorch |
 | [🔢 Digits CNN Classifier](https://github.com/rajaeelkamili/digits-cnn-classifier) | CNN built from scratch for image classification | PyTorch |
-| [🚢 Titanic Survival Classifier](https://github.com/rajaeelkamili/titanic-survival-classifier) | Classic ML classification — data cleaning, encoding, stratified evaluation | scikit-learn |
-| [📡 LoRaWAN Simulation](https://github.com/rajaeelkamili/LPWAN-Simulation) | 12-scenario LPWAN simulation — 25 graphs + interactive Streamlit UI | Python · NumPy · Matplotlib |
-| 🎙️ SoundScope (Private — group project) | Real-time speech analysis platform — live transcription, AI summaries, per-speaker voice identification, web and mobile clients | Whisper · Vosk · Groq · GMM · FastAPI · React · React Native |
+| [🚢 Titanic Survival Classifier](https://github.com/rajaeelkamili/titanic-survival-classifier) | Classic ML classification - data cleaning, encoding, stratified evaluation | scikit-learn |
+| [📡 LoRaWAN Simulation](https://github.com/rajaeelkamili/LPWAN-Simulation) | 12-scenario LPWAN simulation - 25 graphs + interactive Streamlit UI | Python · NumPy · Matplotlib |
+| 🎙️ SoundScope (Private - group project) | Real-time speech analysis platform - live transcription, AI summaries, per-speaker voice identification, web and mobile clients | Whisper · Vosk · Groq · GMM · FastAPI · React · React Native |
 
 **Full-stack & Mobile**
 
 | Project | Description | Stack |
 |---------|-------------|-------|
-| 🚚 PBF Manager (Private — SONASID) | Full-stack platform for a steel plant — weighbridge with SAP data import, automated team scheduling, daily operations reporting | FastAPI · React · SQLAlchemy · SQLite |
-| 🚗 DMS — Driver Monitoring System (Private) | Multisensor driver behavior detection (EEG + BLE + 3D Camera + Wheel) | Python · PyQt6 · HDF5 |
+| 🚚 PBF Manager (Private - SONASID) | Full-stack platform for a steel plant - weighbridge with SAP data import, automated team scheduling, daily operations reporting | FastAPI · React · SQLAlchemy · SQLite |
+| 🚗 DMS - Driver Monitoring System (Private) | Multisensor driver behavior detection (EEG + BLE + 3D Camera + Wheel) | Python · PyQt6 · HDF5 |
 | [⚽ Yallah Nl3bo](https://github.com/rajaeelkamili/Yallah-Nl3bo) | Football match organizer app for Morocco | React Native · Expo · Node.js · MongoDB |
 | [🌿 HealthyLife](https://github.com/rajaeelkamili/HealthyLife) | Personal health tracking app (habits, meds, appointments) | Flutter · SQLite · Provider |
 | [🎬 CineMax](https://github.com/rajaeelkamili/CineMaX) | Movie explorer with AI chatbot, NFC sharing & 6 live sensors | Android Java · TMDB · TFLite |
-| [🏨 JEE — Hotel & Club](https://github.com/rajaeelkamili/Projet_JEE_Rajae_Houda) | Two Spring Boot apps: hotel reservation + sports club REST API | Spring Boot · JPA · Thymeleaf |
+| [🏨 JEE - Hotel & Club](https://github.com/rajaeelkamili/Projet_JEE_Rajae_Houda) | Two Spring Boot apps: hotel reservation + sports club REST API | Spring Boot · JPA · Thymeleaf |
 | [🔐 RaHo Tech](https://github.com/rajaeelkamili/gestion-besoins-raho-tech) | Internal request management system with role-based workflow | PHP · MySQL · Bootstrap |
-| 🧾 ERP/CRM — AuraTech (Group) | Odoo Community ERP/CRM for an IT services company, with AI integration | Odoo · Python · PostgreSQL |
+| 🧾 ERP/CRM - AuraTech (Group) | Odoo Community ERP/CRM for an IT services company, with AI integration | Odoo · Python · PostgreSQL |
 
 ---
 
 ## Experience
 
-🏭 **Generative AI & Software Engineering Intern** — OCP Group
+🏭 **Generative AI & Software Engineering Intern** - OCP Group
 
-🔐 **Cybersecurity Intern** — SONASID
+🔐 **Cybersecurity Intern** - SONASID
 
 ---
 
 ## Certifications
 
-**Cybersecurity, AI, HTML** — Cisco
+- **AWS**: Generative AI Foundations, Machine Learning for NLP, Machine Learning Foundations, Cloud Foundations
+- **Cisco**: Cybersecurity, Modern AI
 
 ---
 
 <div align="center">
 
 *Final-year Engineering Student @ ENSA El Jadida*  
-*Trilingual — Arabic · French · English*
+*Trilingual - Arabic · French · English*
 
 </div>
