@@ -111,6 +111,7 @@ All three are work in progress.
 | [🚢 Titanic Survival Classifier](https://github.com/rajaeelkamili/titanic-survival-classifier) | Classic ML classification - data cleaning, encoding, stratified evaluation | scikit-learn |
 | [📡 LoRaWAN Simulation](https://github.com/rajaeelkamili/LPWAN-Simulation) | 12-scenario LPWAN simulation - 25 graphs + interactive Streamlit UI | Python · NumPy · Matplotlib |
 | [🎙️ SoundScope](https://github.com/rajaeelkamili/detection-bruit) (group project) | Real-time speech analysis platform - live transcription, AI summaries, per-speaker voice identification, web and mobile clients | Whisper · Vosk · Groq · GMM · FastAPI · React · React Native |
+| [🚦 Adaptive Traffic Light](https://github.com/IbtissamIraoui/feu-rouge-inteligent) (group project) | Digital twin of a real El Jadida intersection: ESP32 traffic head, SUMO simulation, rule-based and Double DQN controllers compared with a fixed cycle (10.1 s vs 11.2 s average waiting time) | ESP32 · SUMO · TraCI · NumPy · MQTT |
 
 **Full-stack & Mobile**
 
