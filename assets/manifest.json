@@ -1,0 +1,24 @@
+{
+  "buttons": {
+    "portfolio": {
+      "w": 181,
+      "h": 50,
+      "label": "PORTFOLIO"
+    },
+    "linkedin": {
+      "w": 169,
+      "h": 50,
+      "label": "LINKEDIN"
+    },
+    "email": {
+      "w": 133,
+      "h": 50,
+      "label": "EMAIL"
+    },
+    "cv": {
+      "w": 169,
+      "h": 50,
+      "label": "CV \u00b7 PDF"
+    }
+  }
+}
