@@ -570,6 +570,132 @@ def build_stack(p):
 
 
 # --------------------------------------------------------------------------- #
+# 8. Now panel                                                                 #
+# --------------------------------------------------------------------------- #
+NOW_ROWS = [
+    ("01", "NEXUS", "Industrial digital twin for plant equipment: anomalies & RUL.", "FASTAPI · MQTT · KAFKA · REACT"),
+    ("02", "AgentForge", "Turns a spec into tested code and ready-to-run deployment files.", "FASTAPI · LANGGRAPH · DOCKER"),
+    ("03", "Agent Reliability & Cost Platform", "Traces, evaluates and routes LLM agent calls by quality, latency and cost.", "OPENTELEMETRY · FASTAPI"),
+]
+
+
+def build_now(p):
+    W, H = 1600, 330
+    defs = f"""
+    <radialGradient id="glow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="{p['glow']}" stop-opacity="{p['glow_op']}"/>
+      <stop offset="100%" stop-color="{p['glow']}" stop-opacity="0"/>
+    </radialGradient>
+    <clipPath id="card"><rect width="{W}" height="{H}" rx="28"/></clipPath>
+    """
+    b = ['<g clip-path="url(#card)">']
+    b.append(f'<rect width="{W}" height="{H}" fill="{p["panel"]}"/>')
+    b.append('<circle cx="250" cy="340" r="320" fill="url(#glow)"/>')
+    b.append("</g>")
+    b.append(
+        f'<rect x="0.75" y="0.75" width="{W - 1.5}" height="{H - 1.5}" rx="27.25" '
+        f'fill="none" stroke="{p["stroke"]}" stroke-width="{p["frame_sw"]}"/>'
+    )
+
+    # left column
+    b.append(t(64, 62, "NOW · DECEMBER 2026", "dm", 17, p["accent"], ls=2.0))
+    b.append(
+        f'<text x="62" y="134" class="sg" font-size="54" fill="{p["text"]}" '
+        f'letter-spacing="-1.4">In the <tspan fill="{p["accent"]}">lab.</tspan></text>'
+    )
+    b.append(t(64, 176, "Three builds in motion, in public.", "in", 21, p["muted"]))
+    pill_label = "OPEN TO PFE · FEB 2027"
+    pill_w = round(len(pill_label) * 9.9 + 62)
+    b.append(
+        f'<rect x="64" y="230" width="{pill_w}" height="42" rx="21" '
+        f'fill="{p["accent_soft"]}" stroke="{p["accent_line"]}" stroke-width="1.5"/>'
+    )
+    b.append(f'<circle cx="89" cy="251" r="4.5" fill="{p["accent"]}" class="pulse"/>')
+    b.append(t(106, 256.5, pill_label, "db", 15.5, p["accent"], ls=1.2))
+    b.append(t(64, 306, "EL JADIDA, MOROCCO · UTC+1", "dm", 14, p["dim"], ls=1.2))
+
+    # right column: live work rows
+    top, rh, gap = 46, 74, 8
+    for i, (idx, name, desc, tags) in enumerate(NOW_ROWS):
+        y = top + i * (rh + gap)
+        b.append(
+            f'<rect x="628" y="{y}" width="908" height="{rh}" rx="16" '
+            f'fill="{p["panel2"]}" stroke="{p["stroke"]}" stroke-width="1.5"/>'
+        )
+        b.append(t(652, y + 31, idx, "dm", 15.5, p["accent"], ls=1.2))
+        b.append(t(690, y + 31, name, "sg", 25, p["text"], ls=-0.3))
+        b.append(t(1512, y + 30, tags, "dm", 14, p["dim"], "end", ls=0.9))
+        b.append(t(690, y + 56, desc, "in", 18.5, p["muted"]))
+
+    return shell(W, H, "".join(b), defs, ["sg", "in", "dm", "db"])
+
+
+# --------------------------------------------------------------------------- #
+# 9. Journey timeline                                                         #
+# --------------------------------------------------------------------------- #
+JOURNEY = [
+    ("2021–2022", ["Baccalaureate"], ["Physical Sciences", "Lycée Annajd"], "edu"),
+    ("2022–2024", ["Preparatory cycle"], ["ENSA El Jadida"], "edu"),
+    ("2024–2027", ["Engineering degree"], ["Information & Communication", "Systems · ENSA El Jadida"], "edu"),
+    ("JUL–AUG 2025", ["Cybersecurity Intern"], ["SONASID · El Jadida"], "work"),
+    ("JUN–AUG 2026", ["Generative AI &", "SWE Intern"], ["OCP Group · Jorf Lasfar"], "work"),
+    ("FEB 2027 +", ["What's next: PFE"], ["Applied AI · agentic", "systems · ML engineering"], "next"),
+]
+
+
+def build_journey(p):
+    W, H = 1600, 392
+    b = [
+        f'<rect x="0.75" y="0.75" width="{W - 1.5}" height="{H - 1.5}" rx="28" '
+        f'fill="{p["panel"]}" stroke="{p["stroke"]}" stroke-width="{p["frame_sw"]}"/>'
+    ]
+    b.append(t(64, 62, "THE JOURNEY · 2021 — 2027", "dm", 17, p["accent"], ls=2.0))
+    b.append(
+        f'<text x="62" y="134" class="sg" font-size="52" fill="{p["text"]}" '
+        f'letter-spacing="-1.3">From bac to <tspan fill="{p["accent"]}">PFE.</tspan></text>'
+    )
+    b.append(t(1536, 68, "EDUCATION · INTERNSHIPS · WHAT'S NEXT", "dm", 15, p["dim"], "end", ls=1.2))
+
+    line_y = 238
+    b.append(
+        f'<line x1="182" y1="{line_y}" x2="1418" y2="{line_y}" stroke="{p["stroke2"]}" stroke-width="2"/>'
+    )
+    b.append(
+        f'<line x1="182" y1="{line_y}" x2="1418" y2="{line_y}" stroke="{p["accent"]}" '
+        f'stroke-width="2" stroke-dasharray="5 7" class="flow" opacity="0.75"/>'
+    )
+
+    xs = [182, 429, 676, 924, 1171, 1418]
+    for i, (when, titles, lines, kind) in enumerate(JOURNEY):
+        cx = xs[i]
+        b.append(t(cx, 200, when, "db", 15.5, p["accent"], "middle", ls=1.2))
+        if kind == "edu":
+            b.append(
+                f'<circle cx="{cx}" cy="{line_y}" r="8" fill="{p["panel"]}" '
+                f'stroke="{p["accent"]}" stroke-width="2.5"/>'
+            )
+        elif kind == "work":
+            b.append(f'<circle cx="{cx}" cy="{line_y}" r="15" fill="{p["accent"]}" opacity="0.12"/>')
+            b.append(f'<circle cx="{cx}" cy="{line_y}" r="8" fill="{p["accent"]}"/>')
+        else:
+            b.append(
+                f'<circle cx="{cx}" cy="{line_y}" r="16" fill="none" '
+                f'stroke="{p["accent"]}" stroke-width="2" class="pulse"/>'
+            )
+            b.append(f'<circle cx="{cx}" cy="{line_y}" r="8.5" fill="{p["accent"]}"/>')
+        y = 286
+        for line in titles:
+            b.append(t(cx, y, line, "sg", 23, p["text"], "middle", ls=-0.4))
+            y += 25
+        y += 4
+        for line in lines:
+            b.append(t(cx, y, line, "in", 18.5, p["muted"], "middle"))
+            y += 22
+
+    return shell(W, H, "".join(b), "", ["sg", "in", "dm", "db"])
+
+
+# --------------------------------------------------------------------------- #
 # Main                                                                        #
 # --------------------------------------------------------------------------- #
 def main():
@@ -581,6 +707,8 @@ def main():
         (ASSETS / f"demo-{theme}.svg").write_text(build_demo(palette), encoding="utf-8")
         (ASSETS / f"how-{theme}.svg").write_text(build_how(palette), encoding="utf-8")
         (ASSETS / f"stack-{theme}.svg").write_text(build_stack(palette), encoding="utf-8")
+        (ASSETS / f"now-{theme}.svg").write_text(build_now(palette), encoding="utf-8")
+        (ASSETS / f"journey-{theme}.svg").write_text(build_journey(palette), encoding="utf-8")
         for c in CARDS:
             (ASSETS / f"card-{c['slug']}-{theme}.svg").write_text(build_card(palette, c), encoding="utf-8")
         for key, label, _url, primary in BUTTONS:

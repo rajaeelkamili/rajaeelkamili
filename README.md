@@ -23,7 +23,16 @@ Final-year engineering student at **ENSA El Jadida (Morocco)**, specialised in *
 
 At **OCP Group** I designed an agentic co-pilot for plant operators. With three classmates I built **SoundScope**, a real-time classroom audio analyser that runs from a phone microphone. Around that: MLOps, full-stack, mobile and networks — the range it takes to move a model out of a notebook.
 
-**Right now:** building **NEXUS** (industrial digital twin), **AgentForge** (requirement → tested code + deployment files) and an **agent reliability & cost platform**. Looking for a **4–6 month PFE starting February 2027** — applied AI, agentic systems or ML engineering.
+**Looking for a 4–6 month PFE starting February 2027** — applied AI, agentic systems or ML engineering. Meanwhile, here is what's on my screen:
+
+<p align="center">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/now-dark.svg">
+  <img src="assets/now-light.svg" alt="Now: building NEXUS (industrial digital twin), AgentForge (spec to tested code and deployment files) and an agent reliability &amp; cost platform. Open to a PFE from February 2027, based in El Jadida, Morocco.">
+</picture>
+</p>
+
+<p align="center"><sub><a href="https://github.com/rajaeelkamili/intelligent-industrial-digital-twin"><b>NEXUS</b> ↗</a> · <a href="https://github.com/rajaeelkamili/AgentForge"><b>AgentForge</b> ↗</a> · <a href="https://github.com/rajaeelkamili/agent-reliability-platform"><b>Agent reliability &amp; cost platform</b> ↗</a></sub></p>
 
 ## 01 · Selected work
 
@@ -50,6 +59,13 @@ At **OCP Group** I designed an agentic co-pilot for plant operators. With three 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/pulse-dark.svg">
   <img src="assets/pulse-light.svg" alt="GitHub pulse: a 53-week contribution heatmap for the last 12 months with total contributions, active days, longest and current streaks, best day and monthly momentum.">
+</picture>
+</p>
+
+<p align="center">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/skyline-dark.svg">
+  <img src="assets/skyline-light.svg" alt="Contribution skyline: one isometric tile per week for the last 53 weeks, height set by contributions — quiet winter, then a steep climb to a 67-contribution peak week in December 2026.">
 </picture>
 </p>
 
@@ -92,6 +108,16 @@ At **OCP Group** I designed an agentic co-pilot for plant operators. With three 
 
 ## 05 · Track record
 
+<p align="center">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/journey-dark.svg">
+  <img src="assets/journey-light.svg" alt="The journey from 2021 to 2027: Baccalaureate in Physical Sciences at Lycée Annajd; preparatory cycle at ENSA El Jadida; engineering degree in Information &amp; Communication Systems at ENSA El Jadida; cybersecurity internship at SONASID (summer 2025); Generative AI &amp; SWE internship at OCP Group (summer 2026); what's next — a PFE from February 2027 in applied AI, agentic systems or ML engineering.">
+</picture>
+</p>
+
+<details>
+<summary><b>Full track record — roles, dates, certifications &amp; languages</b></summary>
+
 | When | Role / degree | What & where |
 |:--|:--|:--|
 | Jun – Aug 2026 | **Generative AI & Software Engineering Intern** | **OCP Group**, Jorf Lasfar — agentic co-pilot for plant operators: hybrid RAG (ChromaDB + BM25), local Qwen2.5 via Ollama, autonomous tool-calling, regression tests and live demo · FastAPI · React · Docker |
@@ -103,6 +129,8 @@ At **OCP Group** I designed an agentic co-pilot for plant operators. With three 
 **Certifications** — AWS: Generative AI Foundations · Machine Learning for NLP · Machine Learning Foundations · Engineering Operations Technicians · Cloud Foundations · Cisco: Introduction to Modern AI · Introduction to Cybersecurity.
 
 **Languages** — Arabic (native) · French (C1) · English (C1).
+
+</details>
 
 ---
 
