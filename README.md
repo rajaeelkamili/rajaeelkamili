@@ -7,6 +7,7 @@
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Rajae_Elkamili-0A66C2?style=flat&logo=linkedin&logoColor=white)](https://linkedin.com/in/rajae-elkamili)
 [![Portfolio](https://img.shields.io/badge/Portfolio-rajaeelkamili.github.io-1F4E79?style=flat&logo=githubpages&logoColor=white)](https://rajaeelkamili.github.io/portfolio/)
+[![CV](https://img.shields.io/badge/CV-English_PDF-2E7D32?style=flat&logo=adobeacrobatreader&logoColor=white)](https://rajaeelkamili.github.io/portfolio/cv/CV_Rajae_Elkamili_EN.pdf)
 [![Gmail](https://img.shields.io/badge/Email-contact-EA4335?style=flat&logo=gmail&logoColor=white)](mailto:elkamilirajae@gmail.com)
 
 </div>
@@ -34,6 +35,14 @@ If you only have two minutes, these three show how I work:
 3. **[MLOps: Digits Classifier Deployment](https://github.com/rajaeelkamili/mlops-digits-deployment)**: MLflow tracking, FastAPI serving, Docker.
 
 Full case studies, a CV and two small interactive demos are on my **[portfolio](https://rajaeelkamili.github.io/portfolio/)**.
+
+---
+
+## 🎬 Demo video
+
+[![Watch the SoundScope demo](https://img.shields.io/badge/Demo_video-SoundScope_5_min-1F4E79?style=flat&logo=github&logoColor=white)](https://github.com/rajaeelkamili/detection-bruit/releases/download/demo-video-2026-12-19/SoundScope_demo_5min.mp4)
+
+**[SoundScope](https://github.com/rajaeelkamili/detection-bruit)** turns raw classroom audio into useful indicators: noise level in dB, live transcription (Whisper + Vosk), per-speaker voice identification and information-vs-noise split, with a React dashboard, a Streamlit tool and an Android APK on one shared engine. Built with three classmates. The 5-minute narrated walkthrough is in French with subtitles.
 
 ---
 
@@ -110,7 +119,7 @@ All three are work in progress.
 | [🔢 Digits CNN Classifier](https://github.com/rajaeelkamili/digits-cnn-classifier) | CNN built from scratch for image classification | PyTorch |
 | [🚢 Titanic Survival Classifier](https://github.com/rajaeelkamili/titanic-survival-classifier) | Classic ML classification - data cleaning, encoding, stratified evaluation | scikit-learn |
 | [📡 LoRaWAN Simulation](https://github.com/rajaeelkamili/LPWAN-Simulation) | 12-scenario LPWAN simulation - 25 graphs + interactive Streamlit UI | Python · NumPy · Matplotlib |
-| [🎙️ SoundScope](https://github.com/rajaeelkamili/detection-bruit) (group project) | Real-time speech analysis platform - live transcription, AI summaries, per-speaker voice identification, web and mobile clients | Whisper · Vosk · Groq · GMM · FastAPI · React · React Native |
+| [🎙️ SoundScope](https://github.com/rajaeelkamili/detection-bruit) (group project) | Real-time classroom audio analytics: noise level in dB, live transcription, speaker identification, information vs noise split, web + Android clients · [🎬 5-min demo](https://github.com/rajaeelkamili/detection-bruit/releases/download/demo-video-2026-12-19/SoundScope_demo_5min.mp4) | Whisper · Vosk · GMM · FastAPI · React · React Native |
 | [🚦 Adaptive Traffic Light](https://github.com/IbtissamIraoui/feu-rouge-inteligent) (group project) | Digital twin of a real El Jadida intersection: ESP32 traffic head, SUMO simulation, rule-based and Double DQN controllers compared with a fixed cycle (10.1 s vs 11.2 s average waiting time) | ESP32 · SUMO · TraCI · NumPy · MQTT |
 
 **Full-stack & Mobile**
@@ -130,16 +139,31 @@ All three are work in progress.
 
 ## Experience
 
-🏭 **Generative AI & Software Engineering Intern** - OCP Group
+🏭 **Generative AI & Software Engineering Intern** - OCP Group, Jorf Lasfar · *Jun 2026 - Aug 2026*
 
-🔐 **Cybersecurity Intern** - SONASID
+- Designed a multi-function agentic co-pilot for plant operators: RAG-based retrieval, HSE checklist generation, incident reporting and an autonomous tool-calling agent.
+- Built a hybrid retrieval pipeline (ChromaDB + BM25) served locally with Qwen2.5 3B via Ollama for full data confidentiality, with safeguards against loops and hallucinations.
+- Validated with a regression test suite and a live demo; delivered a production-ready stack (FastAPI, React, Docker, OpenAPI).
+
+🔐 **Cybersecurity Intern** - SONASID, El Jadida · *Jul 2025 - Aug 2025*
+
+- Studied ransomware attacks in industrial environments and simulated an attack in a controlled lab.
+- Evaluated prevention mechanisms (backups, network segmentation, patching, endpoint protection) and designed an incident response plan adapted to industrial constraints.
+
+---
+
+## Education
+
+🎓 **Engineering degree, Information & Communication Systems** - ENSA El Jadida · *2024 - 2027*  
+📘 **Integrated preparatory cycle** - ENSA El Jadida · *2022 - 2024*  
+🎒 **Baccalaureate, Physical Sciences (French option)** - Lycée Annajd · *2021 - 2022*
 
 ---
 
 ## Certifications
 
-- **AWS**: Generative AI Foundations, Machine Learning for NLP, Machine Learning Foundations, Cloud Foundations
-- **Cisco**: Cybersecurity, Modern AI
+- **AWS**: Generative AI Foundations, Machine Learning for NLP, Machine Learning Foundations, Engineering Operations Technicians, Cloud Foundations
+- **Cisco**: Introduction to Modern AI, Introduction to Cybersecurity
 
 ---
 
