@@ -5,6 +5,7 @@ Outputs (dark + light variants):
   assets/pulse-{theme}.svg  -- 53-week contribution heatmap, streaks, momentum
   assets/dna-{theme}.svg    -- language breakdown by bytes + footprint
   assets/feed-{theme}.svg   -- latest public events
+  assets/skyline-{theme}.svg -- isometric 53-week contribution skyline
 
 Run locally or from GitHub Actions (see .github/workflows/pulse.yml).
 On network failure the previously cached assets/source/github-data.json is
@@ -42,6 +43,24 @@ EXTRA = {
         "sweep_op": "0.10",
         "zero_bar": "#dfe7d5",
         "spark": "#4d7c0f",
+    },
+}
+
+# Isometric skyline faces per contribution level (low -> high).
+SKY = {
+    "dark": {
+        "top": ["#4a761b", "#6aa621", "#8fd42b", "#b6f04a"],
+        "left": ["#355714", "#4a7a18", "#659e1e", "#83c32c"],
+        "right": ["#223a0d", "#2f5211", "#3e6b15", "#548a1b"],
+        "empty_top": "#151e18", "empty_left": "#101712", "empty_right": "#0c120e",
+        "floor_color": "#000000", "floor_op": "0.45", "glow_op": "0.17",
+    },
+    "light": {
+        "top": ["#d5e8b5", "#b1db79", "#88c43a", "#5da117"],
+        "left": ["#c0d79f", "#9bc865", "#76ad32", "#4d8911"],
+        "right": ["#a9c288", "#86b354", "#649828", "#40760d"],
+        "empty_top": "#e9efe0", "empty_left": "#dde6d2", "empty_right": "#d2dcc6",
+        "floor_color": "#2f4d12", "floor_op": "0.18", "glow_op": "0.18",
     },
 }
 
@@ -177,9 +196,11 @@ def load_or_fetch() -> dict:
 EXTRA_CSS_PULSE = """
 .sweep{animation:sweep 7s linear infinite}
 .tw{animation:tw 4.4s ease-in-out infinite}
+.glowslow{animation:glowp 6.5s ease-in-out infinite}
 @keyframes sweep{0%{transform:translateX(-320px)}100%{transform:translateX(1600px)}}
 @keyframes tw{0%,100%{opacity:1}50%{opacity:.4}}
-@media (prefers-reduced-motion:reduce){.sweep,.tw{animation:none!important}}
+@keyframes glowp{0%,100%{opacity:.55}50%{opacity:1}}
+@media (prefers-reduced-motion:reduce){.sweep,.tw,.glowslow{animation:none!important}}
 """
 
 
@@ -614,6 +635,137 @@ def build_feed(theme: str, p: dict, data: dict) -> str:
 
 
 # --------------------------------------------------------------------------- #
+# 4. Isometric contribution skyline                                           #
+# --------------------------------------------------------------------------- #
+def build_skyline(theme: str, p: dict, data: dict) -> str:
+    x = EXTRA[theme]
+    sky = SKY[theme]
+    s = compute_stats(data)
+    n = s["ncols"]
+    totals: list[int] = []
+    for c in range(n):
+        tot = 0
+        for r in range(7):
+            v = s["days"].get(s["week0"] + timedelta(days=7 * c + r))
+            if v:
+                tot += v["count"]
+        totals.append(tot)
+    max_val = max(totals) or 1
+    max_i = totals.index(max_val)
+    active_weeks = sum(1 for v in totals if v > 0)
+
+    W, H = 1600, 620
+    defs = f"""
+    <radialGradient id="glow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="{p['glow']}" stop-opacity="{sky['glow_op']}"/>
+      <stop offset="100%" stop-color="{p['glow']}" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="floor" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="{sky['floor_color']}" stop-opacity="{sky['floor_op']}"/>
+      <stop offset="100%" stop-color="{sky['floor_color']}" stop-opacity="0"/>
+    </radialGradient>
+    <clipPath id="card"><rect width="{W}" height="{H}" rx="28"/></clipPath>
+    """
+    b: list[str] = [svg_open(W, H, ["sg", "in", "dm", "db"], EXTRA_CSS_PULSE)]
+    b.append("<defs>" + defs + "</defs>")
+
+    b.append('<g clip-path="url(#card)">')
+    b.append(f'<rect width="{W}" height="{H}" fill="{p["panel"]}"/>')
+    b.append('<circle cx="1360" cy="330" r="420" fill="url(#glow)" class="glowslow"/>')
+    b.append('<ellipse cx="800" cy="494" rx="760" ry="26" fill="url(#floor)"/>')
+    b.append("</g>")
+    b.append(
+        f'<rect x="0.75" y="0.75" width="{W - 1.5}" height="{H - 1.5}" rx="27.25" '
+        f'fill="none" stroke="{p["stroke"]}" stroke-width="{p["frame_sw"]}"/>'
+    )
+
+    # header
+    b.append(t(64, 62, f"CONTRIBUTION SKYLINE · {n} WEEKS", "dm", 17, p["accent"], ls=2.0))
+    b.append(
+        f'<text x="62" y="132" class="sg" font-size="52" fill="{p["text"]}" '
+        f'letter-spacing="-1.3">The year, in <tspan fill="{p["accent"]}">relief.</tspan></text>'
+    )
+    b.append(t(1536, 66, f"PEAK WEEK · {max_val} CONTRIBUTIONS", "db", 15, p["accent"], "end", ls=1.2))
+    b.append(
+        t(1536, 92, f"{active_weeks} ACTIVE WEEKS OF {n} · ONE TILE = ONE WEEK", "dm", 13.5, p["dim"], "end", ls=1.0)
+    )
+
+    # isometric bars
+    hw, hd = 11.5, 6.5
+    step_x = 26.4
+    total_w = (n - 1) * step_x + 2 * hw
+    x0 = 64 + (1472 - total_w) / 2 + hw
+    cy = 478.0
+    max_h = 252.0
+
+    def level(val: int) -> int:
+        if val <= 6:
+            return 0
+        if val <= 13:
+            return 1
+        if val <= 22:
+            return 2
+        return 3
+
+    for i, val in enumerate(totals):
+        cx = x0 + i * step_x
+        if val <= 0:
+            h = 1.5
+            top_c, left_c, right_c = sky["empty_top"], sky["empty_left"], sky["empty_right"]
+        else:
+            h = max(4.0, max_h * val / max_val)
+            k = level(val)
+            top_c, left_c, right_c = sky["top"][k], sky["left"][k], sky["right"][k]
+        b.append(
+            f'<polygon points="{cx - hw:.1f},{cy:.1f} {cx - hw:.1f},{cy - h:.1f} '
+            f'{cx:.1f},{cy + hd - h:.1f} {cx:.1f},{cy + hd:.1f}" fill="{left_c}"/>'
+        )
+        b.append(
+            f'<polygon points="{cx:.1f},{cy + hd:.1f} {cx:.1f},{cy + hd - h:.1f} '
+            f'{cx + hw:.1f},{cy - h:.1f} {cx + hw:.1f},{cy:.1f}" fill="{right_c}"/>'
+        )
+        peak_cls = ' class="tw"' if i == max_i else ""
+        b.append(
+            f'<polygon points="{cx - hw:.1f},{cy - h:.1f} {cx:.1f},{cy - hd - h:.1f} '
+            f'{cx + hw:.1f},{cy - h:.1f} {cx:.1f},{cy + hd - h:.1f}" fill="{top_c}"{peak_cls}/>'
+        )
+
+    # month labels
+    prev_month = None
+    placed_last = -99
+    for c in range(n):
+        first = max(s["week0"] + timedelta(days=7 * c), s["min_d"])
+        m = (first.year, first.month)
+        if m != prev_month:
+            show = (prev_month is not None) or c >= 3
+            if show and c - placed_last >= 2:
+                b.append(
+                    t(round(x0 + c * step_x), 530, MONTHS[first.month - 1], "dm", 14, p["dim"], "middle", ls=1.3)
+                )
+                placed_last = c
+            prev_month = m
+
+    # footer
+    b.append(
+        f'<line x1="64" y1="556" x2="1536" y2="556" stroke="{p["stroke"]}" stroke-width="1.5"/>'
+    )
+    b.append(t(64, 586, "HEIGHT = CONTRIBUTIONS PER WEEK · BUILT FROM THE PUBLIC GRAPH", "dm", 13.5, p["dim"], ls=1.1))
+    sw, swg = 16, 5
+    lw = 34 + 10 + 4 * sw + 3 * swg + 10 + 36
+    lx = 1536 - lw
+    b.append(t(lx, 589, "LOW", "dm", 13.5, p["dim"], ls=1.0))
+    sx = lx + 44
+    for i in range(4):
+        b.append(
+            f'<rect x="{sx + i * (sw + swg)}" y="575" width="{sw}" height="{sw}" rx="4" fill="{sky["top"][i]}"/>'
+        )
+    b.append(t(sx + 4 * (sw + swg) + 2, 589, "HIGH", "dm", 13.5, p["dim"], ls=1.0))
+
+    b.append("</svg>")
+    return "".join(b)
+
+
+# --------------------------------------------------------------------------- #
 # Main                                                                        #
 # --------------------------------------------------------------------------- #
 def main() -> None:
@@ -627,6 +779,9 @@ def main() -> None:
         )
         (ASSETS / f"feed-{theme}.svg").write_text(
             build_feed(theme, palette, data), encoding="utf-8"
+        )
+        (ASSETS / f"skyline-{theme}.svg").write_text(
+            build_skyline(theme, palette, data), encoding="utf-8"
         )
     s = compute_stats(data)
     print(
