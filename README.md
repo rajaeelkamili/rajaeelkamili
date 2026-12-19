@@ -15,7 +15,7 @@
 <p align="center">
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/stats-dark.svg">
-  <img src="assets/stats-light.svg" alt="26 projects built, 2 industry internships, 196 tests on the flagship project with 5 CI jobs, 7 AWS and Cisco certifications.">
+  <img src="assets/stats-light.svg" alt="26 projects built, 2 industry internships, 196 tests on the flagship project with 5 CI jobs, 13 AWS, Google Cloud and Cisco certifications.">
 </picture>
 </p>
 
@@ -126,7 +126,9 @@ At **OCP Group** I designed an agentic co-pilot for plant operators. With three 
 | 2022 – 2024 | Integrated preparatory cycle | ENSA El Jadida |
 | 2021 – 2022 | Baccalaureate — Physical Sciences (French option) | Lycée Annajd |
 
-**Certifications** — AWS: Generative AI Foundations · Machine Learning for NLP · Machine Learning Foundations · Engineering Operations Technicians · Cloud Foundations · Cisco: Introduction to Modern AI · Introduction to Cybersecurity.
+**Certifications (13)** — **AWS (8):** Cloud Architecting · Cloud Developing · Cloud Security Foundations · Cloud Foundations · Generative AI Foundations · Machine Learning for NLP · Machine Learning Foundations · Engineering Operations Technicians · **Google Cloud (2):** Build a Secure Google Cloud Network · Implement Cloud Security Fundamentals · **Cisco (3):** Introduction to Modern AI · HTML Essentials · Introduction to Cybersecurity.
+
+**Credly wallets** — [rajae-elkamili.1a2a84b7](https://www.credly.com/users/rajae-elkamili.1a2a84b7) · [rajae-elkamili.c78045eb](https://www.credly.com/users/rajae-elkamili.c78045eb)
 
 **Languages** — Arabic (native) · French (C1) · English (C1).
 

@@ -260,7 +260,7 @@ def build_stats(p):
         ("26", "PROJECTS BUILT"),
         ("2", "INDUSTRY INTERNSHIPS"),
         ("196", "TESTS ON FLAGSHIP · 5 CI JOBS"),
-        ("7", "AWS + CISCO CERTIFICATIONS"),
+        ("13", "AWS · GOOGLE CLOUD · CISCO CERTS"),
     ]
     cw = W / 4
     for i, (num, label) in enumerate(stats):
