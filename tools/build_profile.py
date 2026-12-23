@@ -187,7 +187,7 @@ def build_hero(p):
 
     # ---- subline
     b.append(
-        t(64, 482, "Final-year engineering student — agentic AI, RAG & applied machine learning.",
+        t(64, 482, "Final-year engineering student: agentic AI, RAG & applied machine learning.",
           "in", 26, p["muted"])
     )
     b.append(
@@ -257,7 +257,7 @@ def build_stats(p):
         f'fill="{p["panel"]}" stroke="{p["stroke"]}" stroke-width="{p["frame_sw"]}"/>'
     ]
     stats = [
-        ("26", "PROJECTS BUILT"),
+        ("27", "PROJECTS BUILT"),
         ("2", "INDUSTRY INTERNSHIPS"),
         ("196", "TESTS ON FLAGSHIP · 5 CI JOBS"),
         ("14", "AWS · GOOGLE CLOUD · CISCO CERTS"),
@@ -344,7 +344,7 @@ def build_demo(p):
     b.append(play_triangle(96, 535, 19, p["accent_on"]))
     b.append(t(128, 542, "WATCH THE 5-MIN DEMO", "db", 19, p["accent_on"], ls=1.4))
     b.append(
-        t(64, 596, "github.com/rajaeelkamili/detection-bruit — French voice-over + subtitles",
+        t(64, 596, "github.com/rajaeelkamili/detection-bruit · French voice-over + subtitles",
           "dm", 15.5, p["dim"])
     )
 
@@ -382,8 +382,8 @@ CARDS = [
         "metric": "AUROC 0.88",
         "metric_sub": "false-alarm rate 0.34",
         "body": [
-            "Three detectors — autoencoder, Isolation Forest,",
-            "ECOD — compared on 16 runs of industrial sensor",
+            "Three detectors (autoencoder, Isolation Forest,",
+            "ECOD) compared on 16 runs of industrial sensor",
             "data. A failed transfer test is reported, not hidden.",
         ],
         "chips": "PYTORCH · PYOD · RUPTURES · FASTAPI",
@@ -398,7 +398,7 @@ CARDS = [
         "metric_sub": "tool-calling agent on Qwen2.5",
         "body": [
             "Hybrid retrieval plus an agent that picks its own",
-            "tools, running fully on a local model with Ollama —",
+            "tools, running fully on a local model with Ollama,",
             "benchmarked against a custom-built pipeline.",
         ],
         "chips": "LANGCHAIN · OLLAMA · FAISS · BM25",
@@ -489,10 +489,10 @@ def build_how(p):
     b.append(f'<line x1="60" y1="88" x2="1540" y2="88" stroke="{p["stroke"]}" stroke-width="1.5"/>')
 
     steps = [
-        ("01", "Frame", ["Start from the decision", "the system must make —", "and how it will fail."]),
+        ("01", "Frame", ["Start from the decision", "the system must make,", "and how it will fail."]),
         ("02", "Build", ["Local-first. Hybrid RAG,", "small models that fit,", "one engine, any client."]),
-        ("03", "Evaluate", ["Per-run protocols, false", "alarms, ablations — and", "the negative results."]),
-        ("04", "Ship", ["FastAPI, Docker, React,", "Android APK — 196 tests", "and 5 CI jobs in green."]),
+        ("03", "Evaluate", ["Per-run protocols, false", "alarms, ablations and", "the negative results."]),
+        ("04", "Ship", ["FastAPI, Docker, React,", "Android APK, 196 tests", "and 5 CI jobs in green."]),
     ]
     xs = [60, 445, 830, 1215]
     for i, (num, title, lines) in enumerate(steps):
@@ -634,11 +634,11 @@ def build_now(p):
 # 9. Journey timeline                                                         #
 # --------------------------------------------------------------------------- #
 JOURNEY = [
-    ("2021–2022", ["Baccalaureate"], ["Physical Sciences", "Lycée Annajd"], "edu"),
-    ("2022–2024", ["Preparatory cycle"], ["ENSA El Jadida"], "edu"),
-    ("2024–2027", ["Engineering degree"], ["Information & Communication", "Systems · ENSA El Jadida"], "edu"),
-    ("JUL–AUG 2025", ["Cybersecurity Intern"], ["SONASID · El Jadida"], "work"),
-    ("JUN–AUG 2026", ["Generative AI &", "SWE Intern"], ["OCP Group · Jorf Lasfar"], "work"),
+    ("2021-2022", ["Baccalaureate"], ["Physical Sciences", "Lycée Annajd"], "edu"),
+    ("2022-2024", ["Preparatory cycle"], ["ENSA El Jadida"], "edu"),
+    ("2024-2027", ["Engineering degree"], ["Information & Communication", "Systems · ENSA El Jadida"], "edu"),
+    ("JUL-AUG 2025", ["Cybersecurity Intern"], ["SONASID · El Jadida"], "work"),
+    ("JUN-AUG 2026", ["Generative AI &", "SWE Intern"], ["OCP Group · Jorf Lasfar"], "work"),
     ("FEB 2027 +", ["What's next: PFE"], ["Applied AI · agentic", "systems · ML engineering"], "next"),
 ]
 
@@ -649,7 +649,7 @@ def build_journey(p):
         f'<rect x="0.75" y="0.75" width="{W - 1.5}" height="{H - 1.5}" rx="28" '
         f'fill="{p["panel"]}" stroke="{p["stroke"]}" stroke-width="{p["frame_sw"]}"/>'
     ]
-    b.append(t(64, 62, "THE JOURNEY · 2021 — 2027", "dm", 17, p["accent"], ls=2.0))
+    b.append(t(64, 62, "THE JOURNEY · 2021 - 2027", "dm", 17, p["accent"], ls=2.0))
     b.append(
         f'<text x="62" y="134" class="sg" font-size="52" fill="{p["text"]}" '
         f'letter-spacing="-1.3">From bac to <tspan fill="{p["accent"]}">PFE.</tspan></text>'
