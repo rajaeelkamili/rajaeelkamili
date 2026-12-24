@@ -721,8 +721,8 @@
    "level": 0
   },
   "2026-06-19": {
-   "count": 12,
-   "level": 1
+   "count": 16,
+   "level": 2
   },
   "2026-06-20": {
    "count": 0,
@@ -861,7 +861,7 @@
    "level": 0
   },
   "2026-07-24": {
-   "count": 1,
+   "count": 2,
    "level": 1
   },
   "2026-07-25": {
@@ -877,7 +877,7 @@
    "level": 0
   },
   "2026-07-28": {
-   "count": 1,
+   "count": 2,
    "level": 1
   },
   "2026-07-29": {
@@ -1033,7 +1033,7 @@
    "level": 0
   },
   "2026-09-05": {
-   "count": 1,
+   "count": 2,
    "level": 1
   },
   "2026-09-06": {
@@ -1049,7 +1049,7 @@
    "level": 1
   },
   "2026-09-09": {
-   "count": 10,
+   "count": 14,
    "level": 1
   },
   "2026-09-10": {
@@ -1073,7 +1073,7 @@
    "level": 0
   },
   "2026-09-15": {
-   "count": 6,
+   "count": 7,
    "level": 1
   },
   "2026-09-16": {
@@ -1089,7 +1089,7 @@
    "level": 0
   },
   "2026-09-19": {
-   "count": 6,
+   "count": 7,
    "level": 1
   },
   "2026-09-20": {
@@ -1261,12 +1261,12 @@
    "level": 2
   },
   "2026-11-01": {
-   "count": 12,
+   "count": 14,
    "level": 1
   },
   "2026-11-02": {
-   "count": 23,
-   "level": 2
+   "count": 33,
+   "level": 3
   },
   "2026-11-03": {
    "count": 1,
@@ -1357,7 +1357,7 @@
    "level": 0
   },
   "2026-11-25": {
-   "count": 2,
+   "count": 4,
    "level": 1
   },
   "2026-11-26": {
@@ -1373,24 +1373,24 @@
    "level": 0
   },
   "2026-11-29": {
-   "count": 14,
-   "level": 1
+   "count": 15,
+   "level": 2
   },
   "2026-11-30": {
-   "count": 18,
+   "count": 19,
    "level": 2
   },
   "2026-12-01": {
-   "count": 8,
+   "count": 11,
    "level": 1
   },
   "2026-12-02": {
-   "count": 1,
+   "count": 5,
    "level": 1
   },
   "2026-12-03": {
-   "count": 0,
-   "level": 0
+   "count": 4,
+   "level": 1
   },
   "2026-12-04": {
    "count": 0,
@@ -1401,16 +1401,16 @@
    "level": 0
   },
   "2026-12-06": {
-   "count": 16,
+   "count": 23,
    "level": 2
   },
   "2026-12-07": {
-   "count": 14,
-   "level": 1
+   "count": 21,
+   "level": 2
   },
   "2026-12-08": {
-   "count": 0,
-   "level": 0
+   "count": 6,
+   "level": 1
   },
   "2026-12-09": {
    "count": 0,
@@ -1421,16 +1421,16 @@
    "level": 0
   },
   "2026-12-11": {
-   "count": 2,
+   "count": 3,
    "level": 1
   },
   "2026-12-12": {
-   "count": 12,
-   "level": 1
+   "count": 21,
+   "level": 2
   },
   "2026-12-13": {
-   "count": 36,
-   "level": 3
+   "count": 51,
+   "level": 4
   },
   "2026-12-14": {
    "count": 35,
@@ -1441,20 +1441,20 @@
    "level": 1
   },
   "2026-12-16": {
-   "count": 23,
+   "count": 27,
    "level": 2
   },
   "2026-12-17": {
-   "count": 13,
-   "level": 1
+   "count": 19,
+   "level": 2
   },
   "2026-12-18": {
-   "count": 4,
+   "count": 5,
    "level": 1
   },
   "2026-12-19": {
-   "count": 14,
-   "level": 1
+   "count": 21,
+   "level": 2
   },
   "2026-12-20": {
    "count": 11,
@@ -1465,15 +1465,25 @@
    "level": 2
   },
   "2026-12-22": {
-   "count": 57,
+   "count": 59,
    "level": 4
   },
   "2026-12-23": {
-   "count": 4,
+   "count": 43,
+   "level": 3
+  },
+  "2026-12-24": {
+   "count": 7,
    "level": 1
   }
  },
  "events": [
+  {
+   "date": "2026-12-23",
+   "repo": "gestion-besoins-raho-tech",
+   "tag": "PUSH",
+   "text": "Pushed to gestion-besoins-raho-tech"
+  },
   {
    "date": "2026-12-22",
    "repo": "terramind-ai",
@@ -1497,37 +1507,31 @@
    "repo": "rajaeelkamili",
    "tag": "PUSH",
    "text": "Pushed to rajaeelkamili"
-  },
-  {
-   "date": "2026-12-19",
-   "repo": "detection-bruit",
-   "tag": "PUSH",
-   "text": "Pushed to detection-bruit"
   }
  ],
- "fetched_at": "2026-12-23T12:16:38Z",
+ "fetched_at": "2026-12-24T12:25:28Z",
  "languages": {
   "Batchfile": 276,
   "C": 1425,
   "C++": 25913,
   "CMake": 19909,
-  "CSS": 299675,
+  "CSS": 301320,
   "Dart": 236425,
-  "Dockerfile": 7790,
+  "Dockerfile": 8044,
   "HCL": 26857,
-  "HTML": 179956,
+  "HTML": 180014,
   "Hack": 1124,
   "Java": 297073,
-  "JavaScript": 324460,
+  "JavaScript": 331575,
   "Kotlin": 126,
-  "Mako": 468,
+  "Mako": 1103,
   "Objective-C": 38,
   "PHP": 334634,
   "PowerShell": 3736,
-  "Python": 1369548,
-  "Shell": 52822,
+  "Python": 2026093,
+  "Shell": 53816,
   "Swift": 2577,
-  "TypeScript": 714522
+  "TypeScript": 1055652
  },
  "profile": {
   "created_at": "2025-03-17T02:42:59Z",
