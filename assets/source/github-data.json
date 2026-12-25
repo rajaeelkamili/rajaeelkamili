@@ -721,7 +721,7 @@
    "level": 0
   },
   "2026-06-19": {
-   "count": 16,
+   "count": 12,
    "level": 2
   },
   "2026-06-20": {
@@ -861,7 +861,7 @@
    "level": 0
   },
   "2026-07-24": {
-   "count": 2,
+   "count": 1,
    "level": 1
   },
   "2026-07-25": {
@@ -877,7 +877,7 @@
    "level": 0
   },
   "2026-07-28": {
-   "count": 2,
+   "count": 1,
    "level": 1
   },
   "2026-07-29": {
@@ -1033,7 +1033,7 @@
    "level": 0
   },
   "2026-09-05": {
-   "count": 2,
+   "count": 1,
    "level": 1
   },
   "2026-09-06": {
@@ -1049,7 +1049,7 @@
    "level": 1
   },
   "2026-09-09": {
-   "count": 14,
+   "count": 10,
    "level": 1
   },
   "2026-09-10": {
@@ -1073,7 +1073,7 @@
    "level": 0
   },
   "2026-09-15": {
-   "count": 7,
+   "count": 6,
    "level": 1
   },
   "2026-09-16": {
@@ -1089,7 +1089,7 @@
    "level": 0
   },
   "2026-09-19": {
-   "count": 7,
+   "count": 6,
    "level": 1
   },
   "2026-09-20": {
@@ -1166,7 +1166,7 @@
   },
   "2026-10-08": {
    "count": 12,
-   "level": 1
+   "level": 2
   },
   "2026-10-09": {
    "count": 0,
@@ -1185,11 +1185,11 @@
    "level": 1
   },
   "2026-10-13": {
-   "count": 4,
+   "count": 1,
    "level": 1
   },
   "2026-10-14": {
-   "count": 6,
+   "count": 5,
    "level": 1
   },
   "2026-10-15": {
@@ -1257,15 +1257,15 @@
    "level": 1
   },
   "2026-10-31": {
-   "count": 16,
+   "count": 18,
    "level": 2
   },
   "2026-11-01": {
-   "count": 14,
-   "level": 1
+   "count": 11,
+   "level": 2
   },
   "2026-11-02": {
-   "count": 33,
+   "count": 23,
    "level": 3
   },
   "2026-11-03": {
@@ -1273,8 +1273,8 @@
    "level": 1
   },
   "2026-11-04": {
-   "count": 0,
-   "level": 0
+   "count": 1,
+   "level": 1
   },
   "2026-11-05": {
    "count": 0,
@@ -1357,7 +1357,7 @@
    "level": 0
   },
   "2026-11-25": {
-   "count": 4,
+   "count": 2,
    "level": 1
   },
   "2026-11-26": {
@@ -1373,7 +1373,7 @@
    "level": 0
   },
   "2026-11-29": {
-   "count": 15,
+   "count": 14,
    "level": 2
   },
   "2026-11-30": {
@@ -1382,7 +1382,7 @@
   },
   "2026-12-01": {
    "count": 11,
-   "level": 1
+   "level": 2
   },
   "2026-12-02": {
    "count": 5,
@@ -1401,11 +1401,11 @@
    "level": 0
   },
   "2026-12-06": {
-   "count": 23,
+   "count": 19,
    "level": 2
   },
   "2026-12-07": {
-   "count": 21,
+   "count": 14,
    "level": 2
   },
   "2026-12-08": {
@@ -1425,91 +1425,95 @@
    "level": 1
   },
   "2026-12-12": {
-   "count": 21,
+   "count": 17,
    "level": 2
   },
   "2026-12-13": {
-   "count": 51,
+   "count": 36,
    "level": 4
   },
   "2026-12-14": {
    "count": 35,
-   "level": 3
+   "level": 4
   },
   "2026-12-15": {
    "count": 6,
    "level": 1
   },
   "2026-12-16": {
-   "count": 27,
-   "level": 2
+   "count": 23,
+   "level": 3
   },
   "2026-12-17": {
-   "count": 19,
+   "count": 13,
    "level": 2
   },
   "2026-12-18": {
-   "count": 5,
+   "count": 4,
    "level": 1
   },
   "2026-12-19": {
-   "count": 21,
+   "count": 14,
    "level": 2
   },
   "2026-12-20": {
    "count": 11,
-   "level": 1
+   "level": 2
   },
   "2026-12-21": {
    "count": 19,
    "level": 2
   },
   "2026-12-22": {
-   "count": 59,
+   "count": 58,
    "level": 4
   },
   "2026-12-23": {
-   "count": 43,
-   "level": 3
+   "count": 42,
+   "level": 4
   },
   "2026-12-24": {
-   "count": 7,
-   "level": 1
+   "count": 25,
+   "level": 3
+  },
+  "2026-12-25": {
+   "count": 0,
+   "level": 0
   }
  },
  "events": [
   {
-   "date": "2026-12-23",
-   "repo": "gestion-besoins-raho-tech",
-   "tag": "PUSH",
-   "text": "Pushed to gestion-besoins-raho-tech"
-  },
-  {
-   "date": "2026-12-22",
-   "repo": "terramind-ai",
-   "tag": "PUSH",
-   "text": "Pushed to terramind-ai"
-  },
-  {
-   "date": "2026-12-22",
+   "date": "2026-12-24",
    "repo": "Snail-document-intelligence",
    "tag": "PUSH",
    "text": "Pushed to Snail-document-intelligence"
   },
   {
-   "date": "2026-12-21",
-   "repo": "portfolio",
+   "date": "2026-12-23",
+   "repo": "intelligent-industrial-digital-twin",
    "tag": "PUSH",
-   "text": "Pushed to portfolio"
+   "text": "Pushed to intelligent-industrial-digital-twin"
   },
   {
-   "date": "2026-12-19",
-   "repo": "rajaeelkamili",
+   "date": "2026-12-23",
+   "repo": "agent-reliability-platform",
    "tag": "PUSH",
-   "text": "Pushed to rajaeelkamili"
+   "text": "Pushed to agent-reliability-platform"
+  },
+  {
+   "date": "2026-12-23",
+   "repo": "pfe-search-assistant",
+   "tag": "PUSH",
+   "text": "Pushed to pfe-search-assistant"
+  },
+  {
+   "date": "2026-12-23",
+   "repo": "digits-cnn-classifier",
+   "tag": "PUSH",
+   "text": "Pushed to digits-cnn-classifier"
   }
  ],
- "fetched_at": "2026-12-24T12:25:28Z",
+ "fetched_at": "2026-12-25T12:11:09Z",
  "languages": {
   "Batchfile": 276,
   "C": 1425,
